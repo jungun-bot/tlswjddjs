@@ -1,0 +1,5 @@
+{
+  "name": "영상분석",
+  "description": "An application to extract numerical data from specific gauges in a video at timed intervals and export it to a CSV file.",
+  "requestFramePermissions": []
+}
